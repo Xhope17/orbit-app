@@ -1,10 +1,11 @@
 import { ChangeDetectionStrategy, Component, input, output } from '@angular/core';
 import { UserProfile } from '../../../../../interfaces/user-profile.interface';
 import { RouterLink } from '@angular/router';
+import { DatePipe } from '@angular/common';
 
 @Component({
   selector: 'app-profile-header',
-  imports: [RouterLink],
+  imports: [RouterLink, DatePipe],
   templateUrl: './profile-header-component.html',
   styleUrl: './profile-header-component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

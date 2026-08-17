@@ -8,6 +8,7 @@ export interface PostAuthorResponse {
   username: string;
   displayName: string;
   avatarUrl: string | null;
+  isVerified?: boolean;
   isFollowing: boolean;
 }
 

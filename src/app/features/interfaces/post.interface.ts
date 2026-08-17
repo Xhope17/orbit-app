@@ -3,6 +3,7 @@ export interface PostAuthor {
   username: string;
   displayName: string;
   avatarUrl: string | null;
+  isVerified?: boolean;
   isFollowing: boolean;
 }
 
@@ -45,6 +46,7 @@ export interface PostComment {
   likeCount: number;
   isLiked: boolean;
   createdAt: string;
+  updatedAt?: string;
 }
 
 export interface LikeResponse {
