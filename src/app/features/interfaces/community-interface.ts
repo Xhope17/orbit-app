@@ -23,6 +23,7 @@ export interface Community {
   hasPendingJoinRequest?: boolean;
   hasPendingInvitation?: boolean;
   createdAt?: string;
+  updatedAt?: string;
 }
 
 // miembros y roles

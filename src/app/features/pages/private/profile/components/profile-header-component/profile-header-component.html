@@ -80,11 +80,13 @@
 
   <p class="text-sm mb-3">{{ currentProfile()?.bio }}</p>
 
-  <div class="flex gap-4 text-sm text-base-content/60 mb-4">
-    <span class="flex gap-1 items-center"
-      ><i class="fa-regular fa-calendar"></i> Joined May 2026</span
-    >
-  </div>
+  @if (currentProfile()?.createdAt) {
+    <div class="flex gap-4 text-sm text-base-content/60 mb-4">
+      <span class="flex gap-1 items-center"
+        ><i class="fa-regular fa-calendar"></i> Joined {{ currentProfile()?.createdAt | date:'MMMM d, yyyy' }}</span
+      >
+    </div>
+  }
 
   <div class="flex gap-4 text-sm mt-4">
     <a [routerLink]="['/', usernameUrl(), 'following']" class="hover:underline cursor-pointer">
